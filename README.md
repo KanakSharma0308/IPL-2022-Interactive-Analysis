@@ -1,4 +1,5 @@
 IPL 2022: Exploratory Data Analysis (EDA)
+
 📌 Project Overview
 This project provides a comprehensive analysis of the Indian Premier League (IPL) 2022 season. Inspired by the "Python for Data Analyst" series, the goal was to apply data cleaning and interactive visualization techniques to uncover match-winning trends, venue impacts, and individual player brilliance.
 
